@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Presente 🎁</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TELA INICIAL -->
+  <div id="start-screen">
+    <div class="terminal">
+      <p id="typing"></p>
+
+      <button id="btn" class="hidden" onclick="iniciar()">
+        ▶ EXECUTAR PRESENTE
+      </button>
+    </div>
+  </div>
+
+  <!-- CONTEÚDO FINAL -->
+  <div id="content" class="hidden">
+
+    <div class="flash"></div>
+
+    <h1>🎂 Feliz Aniversário!</h1>
+    <p>Seu presente foi desbloqueado 😎</p>
+
+    <video id="video" controls>
+      <source src="video.mp4" type="video/mp4">
+    </video>
+
+    <button onclick="reiniciarVideo()">Reassistir 🔁</button>
+
+  </div>
+
+  <audio id="music" src="musica.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

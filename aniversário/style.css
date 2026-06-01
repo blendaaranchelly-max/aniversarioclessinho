@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1b3a;
+  color: white;
+  overflow: hidden;
+}
+
+/* TELAS (separadas de verdade) */
+#start-screen,
+#content {
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  flex-direction: column;
+}
+
+/* terminal */
+.terminal {
+  width: 80%;
+  max-width: 700px;
+}
+
+/* texto digitando */
+#typing {
+  font-size: 18px;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+/* botões */
+button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+
+  background: white;
+  color: #0b1b3a;
+  font-weight: bold;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* esconder */
+.hidden {
+  display: none !important;
+}
+
+/* conteúdo final */
+#content {
+  background: #0b1b3a;
+}
+
+/* vídeo */
+video {
+  margin-top: 20px;
+  width: 90%;
+  max-width: 600px;
+  border-radius: 12px;
+}
+
+/* flash */
+.flash {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: white;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* confetes */
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
